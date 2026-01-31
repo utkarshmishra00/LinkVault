@@ -1,0 +1,13 @@
+﻿DATABASE SCHEMA
+
+
+{
+  shortId: String,          // Unique Index (e.g., "Ab3d9z")
+  type: String,             // "text" or "file"
+  textData: String,         // Optional (stores text content)
+  fileData: Buffer,         // Optional (stores binary file)
+  contentType: String,      // MIME type (e.g., "image/png")
+  originalFilename: String, // Original name for download
+  createdAt: Date,          // Timestamp
+  expireAt: Date            // TTL Index (Auto-deletes at this time)
+}
